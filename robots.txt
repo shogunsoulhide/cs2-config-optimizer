@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://shogunsoulhide.github.io/cs2-config-optimizer/sitemap.xml

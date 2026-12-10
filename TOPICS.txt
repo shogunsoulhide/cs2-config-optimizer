@@ -1,0 +1,16 @@
+cs2
+cs2-windows
+cs2-offline
+cs2-tool
+cs2-config-windows
+cs2-config-offline
+cs2-config-tool
+fps-optimizer
+config-optimizer
+performance
+frame-pacing
+cs2-graphics-settings
+cs2-performance-presets
+cs2-config-tweaker
+cs2-config-optimizer
+cs2-config-optimizer-windows
